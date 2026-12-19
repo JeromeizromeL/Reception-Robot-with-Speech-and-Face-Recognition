@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 710" fill="none">
+  <title>Orbit the floating reception robot waves hello</title>
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2=".22" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".62" stop-color="#fffdf5"/>
+      <stop offset="1" stop-color="#c9d7ea"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" x2=".25" y1="0" y2="1">
+      <stop stop-color="#5a85ff"/>
+      <stop offset="1" stop-color="#1542bc"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" x2=".12" y1="0" y2="1">
+      <stop stop-color="#214155"/>
+      <stop offset="1" stop-color="#09202c"/>
+    </linearGradient>
+    <path id="star" d="M0-25Q2-2 21 0 2 2 0 25-2 2-21 0-2-2 0-25" fill="white"/>
+  </defs>
+  <g stroke="#fff" stroke-width="1.5" opacity=".62">
+    <ellipse cx="280" cy="354" rx="315" ry="155" transform="rotate(-37 280 354)"/>
+    <circle cx="280" cy="354" r="236" stroke-dasharray="3 12"/>
+  </g>
+  <use href="#star" transform="translate(94 174)"/>
+  <use href="#star" transform="translate(460 520) scale(.75)"/>
+  <use href="#star" transform="translate(120 143) scale(.45)"/>
+  <circle cx="375" cy="138" r="8" fill="#fff"/>
+  <circle cx="165" cy="560" r="6" fill="#fff"/>
+  <ellipse cx="275" cy="591" rx="99" ry="11" fill="#1c54b7" opacity=".17"/>
+  <!-- Shell, shoulder joints and hands -->
+  <g stroke="#163547" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M194 405l-42 53m173-39 72 2 34-66" stroke-width="35"/>
+    <g transform="rotate(20 149 462)">
+      <rect x="119" y="406" width="60" height="108" rx="30" fill="url(#shell)"/>
+      <path d="M120 462h58" stroke-width="3"/>
+    </g>
+    <rect x="199" y="386" width="139" height="148" rx="65" fill="url(#blue)"/>
+    <path d="M179 386Q179 361 212 361H315Q353 361 353 390L338 465Q333 497 309 503Q262 515 220 503Q196 496 191 467Z" fill="url(#shell)"/>
+    <rect x="206" y="370" width="120" height="37" rx="18" fill="#b7c8e0" stroke="none"/>
+    <g transform="translate(267 452) rotate(-35)" stroke="#2053d9">
+      <circle r="13" fill="#2053d9" stroke="none"/>
+      <ellipse rx="25" ry="10" stroke-width="3.5"/>
+    </g>
+    <!-- Antenna and tilted head -->
+    <g transform="rotate(-7 256 280)">
+      <path d="M257 220V150" stroke-width="11"/>
+      <circle cx="257" cy="148" r="20" fill="#ffab5e"/>
+      <circle cx="251" cy="142" r="5" fill="white" stroke="none"/>
+      <rect x="90" y="242" width="332" height="89" rx="33" fill="url(#blue)"/>
+      <rect x="114" y="186" width="286" height="201" rx="88" fill="url(#shell)"/>
+      <rect x="143" y="221" width="229" height="130" rx="60" fill="url(#screen)"/>
+      <path d="M165 263Q177 240 201 240" stroke="#fff" stroke-opacity=".18" stroke-width="7"/>
+      <path d="M203 277v18m107-18v18" stroke="#aaf9e9" stroke-width="16"/>
+      <path d="M238 300Q256 325 275 300" stroke="#aaf9e9" stroke-width="7"/>
+      <path d="M178 306h11m135 0h11" stroke="#ffab77" stroke-width="7"/>
+      <path d="M230 200h48" stroke="#becadd" stroke-width="4"/>
+    </g>
+    <g transform="rotate(16 429 343)">
+      <rect x="399" y="315" width="63" height="95" rx="31" fill="url(#shell)"/>
+      <path d="M399 359h63" stroke-width="3"/>
+      <path d="M397 315 373 286Q366 275 375 269Q384 263 392 275L402 286V252Q402 236 414 236Q422 236 424 246V234Q424 219 435 219Q447 219 447 234V245Q448 231 459 233Q470 234 470 248V291Q470 328 435 328Q412 328 397 315Z" fill="url(#blue)"/>
+      <path d="M424 246v25m23-26v25m-45 16q19-6 22 13" stroke-width="4"/>
+    </g>
+    <path d="M439 197l-8-17m33 16 4-21m17 35 15-13" stroke="#2053d9" stroke-width="7"/>
+  </g>
+</svg>
